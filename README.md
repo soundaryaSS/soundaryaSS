@@ -9,7 +9,7 @@
 <br />
 
 [![Email](https://img.shields.io/badge/Email-soundaryass264%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:soundaryass264@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin-profile)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/soundaryass/)
 [![GitHub](https://img.shields.io/badge/GitHub-soundaryaSS-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/soundaryaSS)
 
 </div>
